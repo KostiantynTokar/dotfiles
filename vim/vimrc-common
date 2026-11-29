@@ -273,6 +273,7 @@ execute 'source ' .. g:plugins_dir .. '/junegunn/fzf.vim.vim'
 if exepath("node") != ""
     execute 'source ' .. g:plugins_dir .. '/neoclide/coc.nvim.vim'
 endif
+execute 'source ' .. g:plugins_dir .. '/puremourning/vimspector.vim'
 execute 'source ' .. g:plugins_dir .. '/airblade/vim-current-search-match.vim'
 execute 'source ' .. g:plugins_dir .. '/editorconfig/editorconfig-vim.vim'
 
